@@ -232,4 +232,4 @@ const handleSearch = async () => {
 - 서버 통신:
 fetch API를 사용하여 서버와 통신하며, credentials: 'include' 옵션을 통해 인증 정보를 포함하였습니다.
 
-###HouseHold는 위와 같이 FullCalendar를 커스터마이징하여 가계부 기능에 필요한 다양한 요구 사항을 구현하였습니다
+### HouseHold는 위와 같이 FullCalendar를 커스터마이징하여 가계부 기능에 필요한 다양한 요구 사항을 구현하였습니다
