@@ -35,3 +35,15 @@
 1. `/check-bank-account` 에 대한 유무 판단 후, 각 요청을 처리합니다. 
 2. 총 예적금, 총 대출에 대한 업데이트가 가능합니다. 
 3. 보유 투자에 대해 '세부사항' 버튼을 통해 모달창으로 투자 내역 추가가 가능합니다. 
+
+
+### Controller Code
+📌 [총 자산](https://github.com/LittlePrince327/AICC_MyAssetPlan/blob/main/server/src/controllers/myAssetPlanerController.js#L532C1-L651C3)
+
+📌 [목표 예산](https://github.com/LittlePrince327/AICC_MyAssetPlan/blob/main/server/src/controllers/myAssetPlanerController.js#L92C1-L138C3)
+
+📌 [예적금 및 대출](https://github.com/LittlePrince327/AICC_MyAssetPlan/blob/main/server/src/controllers/myAssetPlanerController.js#L140C1-L348C3)
+
+📌 [보유 투자 대시 보드](https://github.com/LittlePrince327/AICC_MyAssetPlan/blob/main/server/src/controllers/myAssetPlanerController.js#L351C1-L529C3)
+
+📌 [보유 투자 내역 추가 및 기록 조회](https://github.com/LittlePrince327/AICC_MyAssetPlan/blob/main/server/src/controllers/myAssetPlanerController.js#L736C1-L898C1)
