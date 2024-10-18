@@ -23,13 +23,13 @@
 - 메모 기능으로 각 날짜별 메모 작성
 - 키워드 내역 상세정보 검색
 
-###1.NPM 통합 설치 (Node.js환경): 
+### 1.NPM 통합 설치 (Node.js환경): 
 ```
   `npm install fullcalendar`  
   `npm install @fullcalendar/react`
 ``` 
 
-###2. FullCalendar 모듈 입포트 (React환경):
+### 2. FullCalendar 모듈 입포트 (React환경):
 ```
  import FullCalendar from '@fullcalendar/react';
  import dayGridPlugin from '@fullcalendar/daygrid';
@@ -40,15 +40,15 @@
 ```
 <FullCalendar
   ref={calendarRef}						// 캘린더 참조 설정
-  plugins={[dayGridPlugin, interactionPlugin]} 	// 사용 플러그인
-  initialView="dayGridMonth" 				// 초기 뷰: 월간
-  timeZone="local" 					// 시간대 설정
-  initialDate={today.toISOString().split('T')[0]} 	// 초기 날짜: 오늘
+  plugins={[dayGridPlugin, interactionPlugin]} 	                // 사용 플러그인
+  initialView="dayGridMonth" 				        // 초기 뷰: 월간
+  timeZone="local" 					        // 시간대 설정
+  initialDate={today.toISOString().split('T')[0]} 	        // 초기 날짜: 오늘
   events={events} 						// 이벤트 목록
-  dateClick={handleDateClick} 				// 날짜 클릭 시 호출
-  dayCellDidMount={dayCellDidMount} 		// 날짜 셀 마운트 후 호출
+  dateClick={handleDateClick} 				        // 날짜 클릭 시 호출
+  dayCellDidMount={dayCellDidMount} 		                // 날짜 셀 마운트 후 호출
   headerToolbar={{
-    left: 'prev,next', 					// 왼쪽: 이전/다음 버튼
+    left: 'prev,next', 					        // 왼쪽: 이전/다음 버튼
     center: 'title',   						// 중앙: 제목
     right: '',         						// 오른쪽: 비움
   }}
