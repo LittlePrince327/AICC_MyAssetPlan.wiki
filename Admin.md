@@ -16,6 +16,7 @@
 
 ## Server Side
 1. 요청 온 관리자 권한 확인 
+📌 [controller code](https://github.com/LittlePrince327/AICC_MyAssetPlan/blob/main/server/src/controllers/AdminController.js#L3C1-L22C3)
 - `/api/admin/admin` 관리자인 경우에만 모든 사용자 정보를 반환합니다. 
 2. 관리자 작업 처리 
 - `/api/admin/warning` POST 요청을 통한 해당 사용자 경고 횟수를 업데이트 합니다. 
