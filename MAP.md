@@ -42,6 +42,8 @@
 
 📌 [목표 예산](https://github.com/LittlePrince327/AICC_MyAssetPlan/blob/main/server/src/controllers/myAssetPlanerController.js#L92C1-L138C3)
 
+📌 [금월 및 전월 지출](https://github.com/LittlePrince327/AICC_MyAssetPlan/blob/main/server/src/controllers/myAssetPlanerController.js#L654C1-L701C3)
+
 📌 [예적금 및 대출](https://github.com/LittlePrince327/AICC_MyAssetPlan/blob/main/server/src/controllers/myAssetPlanerController.js#L140C1-L348C3)
 
 📌 [보유 투자 대시 보드](https://github.com/LittlePrince327/AICC_MyAssetPlan/blob/main/server/src/controllers/myAssetPlanerController.js#L351C1-L529C3)
