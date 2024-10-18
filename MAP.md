@@ -1,9 +1,8 @@
-# MAP 재무 관리 화면
 계좌번호가 등록되어있는 사용자에 한해서 이용 가능합니다. 
 
 사용자의 총 자산, 금월 지출과 전월 지출을 원 그래프로 확인할 수 있으며 예적금과 대출에 대한 대시 보드, 보유 투자에 대한 대시 보드와 추가 업데이트가 가능합니다.
 
-## URL 구조
+# URL 구조
 | app  | HTTP Method | 설명            | 로그인 권한 필요 | 관리자 권한 필요 |
 |---------------|-------------|-----------------|------------------|------------------|
 | /api/my-asset-planer/check-bank-account        | GET        | 계좌정보 유무 확인   | ✅                |                  |
@@ -24,20 +23,20 @@
 | /api/my-asset-planer/save-investments     | POST         | 투자 내역 추가     | ✅                |                   |
 
 
-## MAP 재무 관리 화면 세부 절차
-### Client Side
+# MAP 재무 관리 화면 세부 절차
+## Client Side
 1. `/api/my-asset-planer/check-bank-account` 요청을 통한 사용자 계좌 정보 유무를 판단합니다.
 2. 없을 경우 마이페이지에서 업데이트를 부탁하는 안내를 띄웁니다.
 3. 있을 경우 각 요청에 대한 데이터를 요청하여 표시합니다.
 4. 모달 창이나 수정에 대한 요청을 통해 화면에 표시합니다.
 
-### Server Side
+## Server Side
 1. `/check-bank-account` 에 대한 유무 판단 후, 각 요청을 처리합니다. 
 2. 총 예적금, 총 대출에 대한 업데이트가 가능합니다. 
 3. 보유 투자에 대해 '세부 사항' 버튼을 통해 모달 창으로 투자 내역 추가가 가능합니다. 
 
 
-### Controller Code
+## Controller Code
 📌 [총 자산](https://github.com/LittlePrince327/AICC_MyAssetPlan/blob/main/server/src/controllers/myAssetPlanerController.js#L532C1-L651C3)
 - 총 자산은 사용자의 보유 자본, 정기 예금, 적금, 총 입금 내역, 각 투자에 최신 가격과 환율을 곱하여 더하고, 대출과 총 출금 내역을 빼서 계산합니다.
 
