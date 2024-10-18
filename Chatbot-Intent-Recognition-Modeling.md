@@ -1,5 +1,3 @@
-# 챗봇 의도 인식 모델링
-
 **챗봇 의도 인식 모델**은 사용자의 의도를 정확히 파악하여 후속 답변 생성 시 로직을 구분하기 위한 AI 모델입니다. KF-DeBERTa, KcBERT, KoBERT, kcELECTRA 모델을 비교한 결과, **Accuracy**와 **F1-Score**가 가장 높은 `KF-DeBERTa` 모델을 채택하였습니다.
 
 ## 1. 데이터 수집
