@@ -17,9 +17,11 @@
   </tr>
 </table>
 
+```md
 # Server Node.js 환경 설치 
-- `npm install ioredis` : Redis와 상호작용을 위해 `ioredis` 패키지를 설치합니다.
-- `express-socket.io-session` : Express.js의 세션을 `Socket.IO`와 통합하여, WebSocket에서도 세션 관리를 할 수 있도록 도와줍니다.
+```bash
+npm install ioredis : Redis와 상호작용을 위해 `ioredis` 패키지를 설치합니다.
+express-socket.io-session : Express.js의 세션을 `Socket.IO`와 통합하여, WebSocket에서도 세션 관리를 할 수 있도록 도와줍니다.
 
 # URL 구조
 | app:accounts  | HTTP Method | 설명            | 로그인 권한 필요 | 관리자 권한 필요 |
