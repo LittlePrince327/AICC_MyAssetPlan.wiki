@@ -40,20 +40,22 @@ ARIMA, SARIMA, Prophet, GRU, Exponential Smoothing, Seq2Seq, TFT, Support Vector
   - `retail_sales_mom`: 소매 판매 (전월)
 
 # 모델별 설명
-1. **ARIMA (Autoregressive Integrated Moving Average)**  
-   시계열 데이터의 자기상관성과 이동 평균을 활용하여 예측하는 통계 모델.
+1. **[ARIMA ](https://https://wikidocs.net/202626)**  
+
+   시계열 데이터 예측에 많이 사용되는 통계적 모델로 과거의 데이터를 기반으로 미래의 주가를 예측합니다.
 
 2. [SARIMA](https://www.geeksforgeeks.org/sarima-seasonal-autoregressive-integrated-moving-average/)
 
-SARIMA 모델은 '계절성 자기 회귀 통합 이동 평균 모델'이라고 하며, 복잡한 시계열 데이터, 특히 계절적 변동성을 가진 데이터를 분석하는 고급 통계적 방법입니다. 이 모델은 시계열 데이터에서 계절성과 비계절성을 모두 반영할 수 있습니다.
+   SARIMA 모델은 '계절성 자기 회귀 통합 이동 평균 모델'이라고 하며, 복잡한 시계열 데이터, 특히 계절적 변동성을 가진 데이터를 분석하는 고급 통계적 방법입니다. 이 모델은 시계열 데이터에서 계절성과 비계절성을 모두 반영할 수 있습니다.
 
-### 관련 경제 지표
-- **소비자 물가 지수 (CPI)**
-- **실업률**
-- **연방 준비제도 금리**
-- **달러 환율**
-- **소비자 신뢰 지수**
-- **산업 생산 지수**
+   ### 파라미터로 사용된 경제지표
+   - **소비자 물가 지수 (CPI)**
+   - **실업률**
+   - **연방 준비제도 금리**
+   - **달러 환율**
+   - **소비자 신뢰 지수**
+   - **산업 생산 지수**
+
 
 
 3. **[Prophet](https://hyperconnect.github.io/2020/03/09/prophet-package.html)**  
