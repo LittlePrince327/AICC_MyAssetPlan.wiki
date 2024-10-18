@@ -104,3 +104,132 @@ const formattedEvents = data.data.map((event) => ({
   - 선택한 날짜의 수입/지출 내역을 테이블로 표시합니다.
   - 새로운 내역을 추가하거나 기존 내역을 삭제할 수 있습니다.
   - 해당 날짜의 메모를 작성하고 저장할 수 있습니다.
+```
+const handleDateClick = (info) => {
+  setSelectedDate(info.dateStr);
+  const totals = calculateTotals(info.dateStr);
+  setTotalIncome(totals.totalIncome);
+  setTotalExpense(totals.totalExpense);
+  setIncomeEvents(totals.incomeEvents);
+  setExpenseEvents(totals.expenseEvents);
+  setSelectedMemo(memos[info.dateStr] || '');
+  setIsModalOpen(true);
+};
+```
+#### 6.3 날짜 셀 커스터마이징
+- dayCellDidMount 함수: 각 날짜 셀에 해당 날짜의 총 수입과 지출 금액을 표시합니다.
+- 커스터마이징 내용:
+  - 날짜 셀 하단에 수입과 지출 금액을 각각 다른 스타일로 표시합니다.
+  - ReactDOM을 사용하여 React 요소를 직접 날짜 셀에 렌더링합니다.
+```
+const dayCellDidMount = (info) => {
+  const dateStr = formatDate(info.date);
+  const totals = calculateTotals(dateStr);
+  const content = (
+    <div className="house_total-container">
+      <div className="household_plustotalpay2">+ {totals.totalIncome.toLocaleString()}원</div>
+      <div className="household_minustotalpay2">- {totals.totalExpense.toLocaleString()}원</div>
+    </div>
+  );
+  renderContentToCell(info.el, content);
+};
+```
+#### 6.4 총 수입/지출 금액 계산
+- calculateTotals 함수: 특정 날짜의 총 수입과 지출 금액을 계산합니다.
+- 사용 목적:
+  - 날짜별로 수입과 지출의 합계를 구하여 UI에 표시합니다.
+  - 모달 창과 날짜 셀 커스터마이징에 활용됩니다.
+```
+const calculateTotals = (dateStr) => {
+  const dayEvents = events.filter((event) => formatDate(event.start) === dateStr);
+  const incomeEvents = dayEvents.filter((e) => e.type === '입금');
+  const expenseEvents = dayEvents.filter((e) => e.type === '출금');
+  const totalIncome = incomeEvents.reduce((sum, e) => sum + e.rp_amount, 0);
+  const totalExpense = expenseEvents.reduce((sum, e) => sum + e.rp_amount, 0);
+  return { totalIncome, totalExpense, incomeEvents, expenseEvents };
+};
+```
+#### 6.5 이벤트 추가 및 삭제
+- 이벤트 추가:
+  - 사용자가 모달 창에서 수입 또는 지출 내역을 입력하면 handleSaveButtonClick 함수가 호출됩니다.
+  - 입력된 데이터를 서버에 저장하고, 성공 시 events 상태에 새로운 이벤트를 추가합니다.
+```
+const handleSaveButtonClick = async (type) => {
+  // 데이터 수집 및 서버 저장
+  const data = { /* ... */ };
+  const savedData = await saveDataToServer(data);
+  if (savedData) {
+    const newEvent = { /* ... */ };
+    setEvents((prevEvents) => [...prevEvents, newEvent]);
+    // 상태 업데이트 및 총액 재계산
+  }
+};
+```
+- 이벤트 삭제:
+  - 모달 창에서 삭제 버튼을 클릭하면 handleDeleteButtonClick 함수가 호출됩니다.
+  - 해당 이벤트를 서버에서 삭제하고, 성공 시 events 상태에서 해당 이벤트를 제거합니다.
+```
+const handleDeleteButtonClick = async (event) => {
+  const rp_id = event.rp_id;
+  const deletedData = await deleteDataFromServer(rp_id);
+  if (deletedData) {
+    setEvents((prevEvents) => prevEvents.filter((e) => e.rp_id !== rp_id));
+    // 상태 업데이트 및 총액 재계산
+  }
+};
+```
+#### 6.6 메모 기능 구현
+- 메모 저장:
+  - 사용자가 메모를 작성하고 수정 버튼을 클릭하면 handleEditButtonClick 함수가 호출됩니다.
+  - 메모를 서버에 저장하고, memos 상태에 업데이트합니다.
+- 메모 표시:
+  - 모달 창에서 해당 날짜의 메모를 확인하고 편집할 수 있습니다.
+```
+const handleEditButtonClick = async () => {
+  if (isEditing) {
+    await saveMemoToServer(selectedMemo);
+    setMemos((prevMemos) => ({ ...prevMemos, [selectedDate]: selectedMemo }));
+    setIsEditing(false);
+    setIsModalOpen(false);
+  } else {
+    setIsEditing(true);
+  }
+};
+```
+#### 6.7 검색 기능 구현
+- 검색 처리:
+  - 사용자가 검색어를 입력하고 검색 버튼을 클릭하면 handleSearch 함수가 호출됩니다.
+  - 서버에서 검색 결과를 받아와 searchResults 상태에 저장하고, 검색 결과 모달 창을 표시합니다.
+- 검색 결과 표시:
+  - 검색 결과 모달 창에서 검색된 내역을 테이블로 표시합니다.
+```
+const handleSearch = async () => {
+  const response = await fetch('/api/household/searchHouseHoldData', { /* ... */ });
+  const result = await response.json();
+  if (result.data) {
+    setSearchResults(result.data);
+    setIsSearchModalOpen(true);
+  }
+};
+```
+#### 6.8 로딩 상태 관리
+- isLoading 상태:
+  - 데이터 로딩 중에는 로딩 스피너나 메시지를 표시하여 사용자에게 진행 상황을 안내합니다.
+```
+{isLoading ? (
+  <div className="loading-container">
+    <p className="household-loading">현재 거래내역을 조회중입니다.<br />조금만 기다려주세요.</p>
+  </div>
+) : (
+  <FullCalendar { ... } />
+)}
+```
+### 7. 참고 사항 
+- 데이터 형식 일치:
+날짜 및 금액의 형식을 통일하여 데이터 처리의 일관성을 유지하였습니다.
+- 에러 처리:
+데이터 로딩, 저장, 삭제 시 발생할 수 있는 오류를 콘솔에 출력하고 사용자에게 안내할 수 있도록 예외 처리를 하였습니다.
+- 서버 통신:
+fetch API를 사용하여 서버와 통신하며, credentials: 'include' 옵션을 통해 인증 정보를 포함하였습니다.
+
+###HouseHold는 위와 같이 FullCalendar를 커스터마이징하여 가계부 기능에 필요한 다양한 요구 사항을 구현하였습니다
