@@ -3,7 +3,7 @@
 <table>
   <tr>
     <td>
-      <img src="https://github.com/user-attachments/assets/02c4e5d9-ad24-4a0e-bd4e-8926ca91723e" alt="Redis 이미지" width="300"/>
+      <img src="https://github.com/user-attachments/assets/0a67dda1-1a26-4e16-b728-94736eb6a458" alt="Redis 이미지" width="300"/>
     </td>
     <td>
       <ul>
