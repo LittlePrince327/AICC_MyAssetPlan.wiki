@@ -24,4 +24,5 @@
 | /api/auth/login        | POST        | 로그인          |                 |                  |
 | /api/auth/logout       | POST        | 로그아웃        | ✅                |                  |
 | /api/admin/warning-count     | GET         | 경고 횟수 조회     | ✅                |                  |
-| status/       | GET         | 로그인 상태 확인|                  |                  |
+
+## 
