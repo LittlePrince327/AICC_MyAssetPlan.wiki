@@ -12,14 +12,14 @@
         <li>Redis를 사용하면 여러 서버가 하나의 <strong>중앙 집중식 세션 저장소</strong>를 공유할 수 있어, 서버 간의 세션 동기화 문제를 해결할 수 있습니다.</li>
         <li>Redis는 <strong>메모리 기반</strong>이기 때문에 매우 빠른 속도로 세션 데이터를 읽고 쓸 수 있으며, 성능 향상에 큰 기여를 합니다.</li>
         <li>서버가 재시작되더라도 Redis에 저장된 세션 데이터를 통해 세션이 유지될 수 있습니다.</li>
-        
-<li><code>npm install ioredis</code>: Redis와 상호작용을 위해 <code>ioredis</code> 패키지를 설치합니다.</li>
-        <li><code>express-socket.io-session</code>: Express.js의 세션을 <code>Socket.IO</code>와 통합하여, WebSocket에서도 세션 관리를 할 수 있도록 도와줍니다.</li>
       </ul>
     </td>
   </tr>
 </table>
 
+# Server Node.js 환경 설치 
+- `npm install ioredis` : Redis와 상호작용을 위해 `ioredis` 패키지를 설치합니다.
+- `express-socket.io-session` : Express.js의 세션을 `Socket.IO`와 통합하여, WebSocket에서도 세션 관리를 할 수 있도록 도와줍니다.
 
 # URL 구조
 | app:accounts  | HTTP Method | 설명            | 로그인 권한 필요 | 관리자 권한 필요 |
