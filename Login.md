@@ -1,7 +1,6 @@
-# 로그인
 회원가입을 한 사용자가 로그인하여 웹 서비스를 이용할 수 있도록 합니다.
 
-## Redis 
+# Redis 
 <table>
   <tr>
     <td style="vertical-align: top; padding-right: 20px;">
@@ -22,20 +21,20 @@
 </table>
 
 
-## URL 구조
+# URL 구조
 | app:accounts  | HTTP Method | 설명            | 로그인 권한 필요 | 관리자 권한 필요 |
 |---------------|-------------|-----------------|------------------|------------------|
 | /api/auth/login        | POST        | 로그인          |                 |                  |
 | /api/auth/logout       | POST        | 로그아웃        | ✅                |                  |
 | /api/admin/warning-count     | GET         | 경고 횟수 조회     | ✅                |                  |
 
-## 로그인 세부 절차 
-### Client Side
+# 로그인 세부 절차 
+## Client Side
 1. 사용자가 아이디인 이메일과 비밀번호를 입력합니다. 
 2. 로그인 버튼을 통해 입력한 데이터가 POST 요청으로 전달됩니다. 
 3. 서버로부터 온 응답에 따라 로그인 성공, 실패로 이어집니다.
 
-### Server Side
+## Server Side
 1. `/login` 엔드포인트로부터 로그인 요청을 받습니다. 
 2. 입력값을 Database에 저장된 정보와 비교합니다. 
 3. 일치할 경우 서버는 사용자를 인증하고, 일치하지 않을 경우 로그인 실패로 이어지도록 합니다.
