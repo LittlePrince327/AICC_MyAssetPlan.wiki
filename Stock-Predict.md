@@ -80,7 +80,7 @@ ARIMA, SARIMA, Prophet, GRU, Exponential Smoothing, Seq2Seq, TFT, Support Vector
 
 6. **[Seq2Seq (Sequence to Sequence)](https://velog.io/@lighthouse97/seq2seq-%EB%AA%A8%EB%8D%B8%EC%97%90-%EB%8C%80%ED%95%9C-%EC%9D%B4%ED%95%B4)**
 
-   입력 시퀀스를 변환하여 출력 시퀀스를 생성하는 모델로, 주로 자연어 처리에 사용되지만 시계열 예측에도 응용 가능합니다.
+   Seq2seq 모델은 시퀀스 데이터의 시간적 의존성을 모델링하는 데 중점을 두며, 합성곱 커널을 필요로 하지 않습니다. 대신, 각 시간 스텝에서의 정보를 처리하고 다음 스텝으로 전달하는 메커니즘을 사용합니다.
 
 7. **[TFT(Temporal Fusion Transformer)](https://bigwaveai.tistory.com/5)**
    시계열 예측을 위한 트랜스포머 기반 모델로, 다양한 시계열 데이터를 동시에 처리하고 장기적인 의존성을 잘 모델링합니다.
