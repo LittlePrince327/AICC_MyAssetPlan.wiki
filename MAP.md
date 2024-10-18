@@ -11,19 +11,27 @@
 | /api/my-asset-planer/target     | GET         | 목표 예산 조회     | ✅                |                  |
 | /api/my-asset-planer/target     | PUT         | 목표 예산 업데이트     | ✅                |                  |
 | /api/my-asset-planer/monthly-expenditures     | GET         | 전월, 금월 지출 금액 조회     | ✅                |                  |
-| /api/my-asset-planer/monthly-expenditures     | GET         | 전월, 금월 지출 금액 조회     | ✅                |                  |
-| /api/admin/warning-count     | GET         | 경고 횟수 조회     | ✅                |                   |
+| /api/my-asset-planer/deposit     | GET         | 정기 예금 조회     | ✅                |                  |
+| /api/my-asset-planer/deposit     | PUT         | 정기 예금과 적금 업데이트     | ✅                |                  |
+| /api/my-asset-planer/monthly-fixed-deposit     | GET         | 월 고정 정기 예금 조회     | ✅                |                  |
+| /api/my-asset-planer/monthly-fixed-deposit     | GET         | 월 고정 적금 조회     | ✅                |                  |
+| /api/my-asset-planer/installmentsaving     | GET         | 적금 조회     | ✅                |                  |
+| /api/my-asset-planer/loan     | GET         | 대출 조회     | ✅                |                  |
+| /api/my-asset-planer/loan     | PUT         | 대출 업데이트     | ✅                |                  |
+| /api/my-asset-planer/total-loan-repayment     | GET         | 총 대출 상환 조회     | ✅                |                  |
+| /api/my-asset-planer/stock     | GET         | 사용자 보유 투자 및 수익     | ✅                |                   |
+| /api/my-asset-planer/get-investments     | GET         | 전체 투자 기록 조회     | ✅                |                   |
+| /api/my-asset-planer/save-investments     | POST         | 투자 내역 추가     | ✅                |                   |
 
 
-## 관리자 화면 세부 절차
+## MAP 재무 관리 화면 세부 절차
 ### Client Side
-1. 관리자 권한 확인 요청 전송
-2. 화면 로드
+1. `/api/my-asset-planer/check-bank-account` 요청을 통한 사용자 계좌정보 유무를 판단합니다.
+2. 없을 경우 마이페이지에서 업데이트를 해달라는 안내를 띄웁니다.
+3. 있을 경우 각 요청에 대한 데이터를 요청하여 표시합니다.
+4. 모달창이나 수정에 대한 요청을 통해 화면에 표시합니다.
 
 ### Server Side
-1. 요청 온 관리자 권한 확인 
-- `/api/admin/admin` 관리자인 경우에만 모든 사용자 정보를 반환합니다. 
-2. 관리자 작업 처리 
-- `/api/admin/warning` POST 요청을 통한 해당 사용자 경고 횟수를 업데이트 합니다. 
-- `/api/admin/delete/:id` DELETE 요청을 통한 해당 사용자 정보를 삭제 합니다. 
-- 모든 작업에 있어서 관리자 권한이 확인된 이후에만 처리합니다. 
+1. `/check-bank-account` 에 대한 유무 판단 후, 각 요청을 처리합니다. 
+2. 총 예적금, 총 대출에 대한 업데이트가 가능합니다. 
+3. 보유 투자에 대해 '세부사항' 버튼을 통해 모달창으로 투자 내역 추가가 가능합니다. 
