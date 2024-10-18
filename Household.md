@@ -81,3 +81,20 @@ MAP 프로젝트는 가계부 페이지를 포함하고 있으며,
 사용자가 직관적으로 수입과 지출 내역을 관리할 수 있는 가계부 페이지를 구현하였습니다.
 
 #### 6.1 이벤트 데이터 처리
+- 이벤트 데이터 형식 변환: 서버에서 받아온 데이터를 FullCalendar에서 사용 가능한 형식으로 변환.
+- 수입/지출 구분: rp_part 값을 확인하여 수입은 '입금', 지출은 '출금'으로 구분합니다.
+- 이벤트 상태 관리: events 상태에 모든 이벤트를 저장하고, 
+incomeEvents와 expenseEvents 상태로 수입과 지출 이벤트를 별도로 관리합니다.
+
+```
+const formattedEvents = data.data.map((event) => ({
+  rp_id: event.rp_id,
+  start: event.rp_date,
+  title: `${eventType}: ₩${rpAmount.toLocaleString()}원`,
+  type: eventType,
+  rp_amount: rpAmount,
+  rp_detail: event.rp_detail,
+  allDay: true,
+}));
+
+```
