@@ -44,7 +44,7 @@ ARIMA, SARIMA, Prophet, GRU, Exponential Smoothing, Seq2Seq, TFT, Support Vector
 
    시계열 데이터 예측에 많이 사용되는 통계적 모델로 과거의 데이터를 기반으로 미래의 주가를 예측합니다.
 
-2. [SARIMA](https://www.geeksforgeeks.org/sarima-seasonal-autoregressive-integrated-moving-average/)
+2. [**SARIMA**](https://www.geeksforgeeks.org/sarima-seasonal-autoregressive-integrated-moving-average/)
 
    SARIMA 모델은 '계절성 자기 회귀 통합 이동 평균 모델'이라고 하며, 복잡한 시계열 데이터, 특히 계절적 변동성을 가진 데이터를 분석하는 고급 통계적 방법입니다. 이 모델은 시계열 데이터에서 계절성과 비계절성을 모두 반영할 수 있습니다.
 
