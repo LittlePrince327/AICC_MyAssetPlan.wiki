@@ -55,19 +55,29 @@
 />
 ```
 ### 4. 주요 플러그인 : 
-- dayGridPlugin: 월간, 주간, 일간 그리드 레이아웃을 제공합니다.
-- interactionPlugin: 사용자 상호작용을 지원하는 플러그인으로, 
-드래그 앤 드롭, 리사이징, 이벤트 선택 등의 기능을 제공합니다.
+- dayGridPlugin: 월간 뷰를 제공하여 월별 수입/지출 내역을 확인할 수 있습니다.
+- interactionPlugin: 이벤트 선택 날짜 클릭 등의 사용자 상호작용을 지원하는 플러그인. 
 
 ### 5. API 엔드포인트:
 ```
-- GET /api/household/HouseHold: 가계부 내역 조회
-- POST //api/household/addHouseHoldData: 새로운 내역 추가
-- PUT /api/household/searchHouseHoldData: 검색어 기반 데이터 조회
-- DELETE /api/household/deleteHouseHoldData: 입출금 내역 삭제
-- POST //api/household/saveOrUpdateMemo: 메모 저장 및 업데이트
-- GET /api/household/getMemo:  메모조회
+- GET /api/household/HouseHold                : 가계부 내역 조회
+- POST //api/household/addHouseHoldData       : 새로운 내역 추가
+- PUT /api/household/searchHouseHoldData      : 검색어 기반 데이터 조회
+- DELETE /api/household/deleteHouseHoldData   : 입출금 내역 삭제
+- POST //api/household/saveOrUpdateMemo       : 메모 저장 및 업데이트
+- GET /api/household/getMemo                  : 메모조회
 ```
 
-### 6.  FullCalendar customize
-  
+### 6.  FullCalendar customize:
+아래와 같이 FullCalendar를 커스터마이징하여 가계부 기능에 필요한 다양한 요구 사항을 구현하였습니다. 
+주요 커스터마이징 포인트는 다음과 같습니다.
+- 플러그인 사용 및 초기 설정을 통한 캘린더 구성
+- 이벤트 데이터의 서버 연동 및 상태 관리
+- 날짜 셀의 커스터마이징으로 추가 정보 표시
+- 모달 창을 통한 상세 내역 입력 및 조회 기능
+- 메모 및 검색 기능 등 부가 기능 구현
+
+본 MAP 프로젝트 가계부페이지(별도내역)는 풀 캘린더 라이브러리 기반, 
+사용자가 직관적으로 수입과 지출 내역을 관리할 수 있는 가계부 페이지를 구현하였습니다.
+
+#### 6.1 이벤트 데이터 처리
