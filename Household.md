@@ -36,7 +36,7 @@
  import interactionPlugin from '@fullcalendar/interaction';
 ```
 
-###3. FullCalendar 컴포넌트 설정 (React환경):
+### 3. FullCalendar 컴포넌트 설정 (React환경):
 ```
 <FullCalendar
   ref={calendarRef}						// 캘린더 참조 설정
@@ -54,12 +54,12 @@
   }}
 />
 ```
-###4. 주요 플러그인 : 
+### 4. 주요 플러그인 : 
 - dayGridPlugin: 월간, 주간, 일간 그리드 레이아웃을 제공합니다.
 - interactionPlugin: 사용자 상호작용을 지원하는 플러그인으로, 
 드래그 앤 드롭, 리사이징, 이벤트 선택 등의 기능을 제공합니다.
 
-###5. API 엔드포인트:
+### 5. API 엔드포인트:
 ```
 - GET /api/household/HouseHold: 가계부 내역 조회
 - POST //api/household/addHouseHoldData: 새로운 내역 추가
@@ -69,5 +69,5 @@
 - GET /api/household/getMemo:  메모조회
 ```
 
-###6.  FullCalendar customize
+### 6.  FullCalendar customize
   
