@@ -32,7 +32,7 @@ MAP 프로젝트는 가계부 페이지를 포함하고 있으며,
 - 메모 기능으로 각 날짜별 메모 작성
 - 키워드 내역 상세정보 검색
 
-### 1.NPM 통합 설치 (Node.js환경): 
+### 1.NPM 통합 설치 (Node.js환경): FullCalendar version: 6.1.15
 ```
   `npm install fullcalendar`  
   `npm install @fullcalendar/react`
@@ -45,24 +45,5 @@ MAP 프로젝트는 가계부 페이지를 포함하고 있으며,
  import interactionPlugin from '@fullcalendar/interaction';
 ```
 
-### 3. FullCalendar 컴포넌트 설정 (React환경):
-```
-<FullCalendar
-  ref={calendarRef}						// 캘린더 참조 설정
-  plugins={[dayGridPlugin, interactionPlugin]} 	                // 사용 플러그인
-  initialView="dayGridMonth" 				        // 초기 뷰: 월간
-  timeZone="local" 					        // 시간대 설정
-  initialDate={today.toISOString().split('T')[0]} 	        // 초기 날짜: 오늘
-  events={events} 						// 이벤트 목록
-  dateClick={handleDateClick} 				        // 날짜 클릭 시 호출
-  dayCellDidMount={dayCellDidMount} 		                // 날짜 셀 마운트 후 호출
-  headerToolbar={{
-    left: 'prev,next', 					        // 왼쪽: 이전/다음 버튼
-    center: 'title',   						// 중앙: 제목
-    right: '',         						// 오른쪽: 비움
-  }}
-/>
-```
-### 4. 주요 플러그인 : 
-- dayGridPlugin: 월간 뷰를 제공하여 월별 수입/지출 내역을 확인할 수 있습니다.
-- interactionPlugin: 이벤트 선택 날짜 클릭 등의 사용자 상호작용을 지원하는 플러그인. 
+##  Client FullCalendar 컴포넌트 설정 (client):
+##  Controller Code (server)
