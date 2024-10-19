@@ -1,10 +1,10 @@
 
-# API 엔드포인트
-| app  | HTTP Method | 설명            | 로그인 권한 필요 | 관리자 권한 필요 |
-|---------------|-------------|-----------------|------------------|------------------|
-| /api/my-asset-planer/check-bank-account        | GET        | 계좌정보 유무 확인   | 
-| /api/my-asset-planer/total-asset       | GET        | 총 자산 정보 조회        | ✅                |                  |
-| /api/my-asset-planer/target     | GET         | 목표 예산 조회     | ✅                |                  |
-| /api/my-asset-planer/target     | PUT         | 목표 예산 업데이트     | ✅                |                  |
-| /api/my-asset-planer/monthly-expenditures     | GET         | 전월, 금월 지출 금액 조회     | ✅                |                  |
-| /api/my-asset-planer/deposit     | GET         | 정기 예금 조회     | ✅                |                  |
+## API 엔드포인트
+| app  | HTTP Method | 설명            |
+|---------------|-------------|-----------------|
+| /api/household/HouseHold       | GET        | 가계부 내역 조회   | 
+| /api/household/addHouseHoldData        | POST        | 새로운 내역 추가        |
+| /api/household/searchHouseHoldData     | PUT         | 검색어 기반 데이터 조회     |
+| /api/household/deleteHouseHoldData     | DELETE         | 입출금 내역 삭제     |
+| /api/household/saveOrUpdateMemo      | POST         | 메모 저장 및 업데이트     |
+| /api/household/getMemo     | GET         | 메모조회     |
