@@ -1,4 +1,4 @@
-## household 가계부 기능 
+## household 가계부 개요 
 
 MAP 프로젝트는 가계부 페이지를 포함하고 있으며, 
 수입과 지출을 관리하고 분석할 수 있는 기능과 메모 편집 기능을 제공합니다. 
@@ -6,6 +6,14 @@ MAP 프로젝트는 가계부 페이지를 포함하고 있으며,
 
 HouseHold는 아래와 같이 FullCalendar를 커스터마이징하여 
 가계부 기능에 필요한 다양한 요구 사항을 구현하였습니다
+
+### 주요 기능
+
+- 수입 및 지출 내역 추가, 수정, 삭제
+- 일별, 월별 내역 조회
+- 총 수입/지출 금액 표시
+- 메모 기능으로 각 날짜별 메모 작성
+- 키워드 내역 상세정보 검색
 
 ## API 엔드포인트
   | app  | HTTP Method | 설명            |
@@ -26,14 +34,6 @@ HouseHold는 아래와 같이 FullCalendar를 커스터마이징하여
 
 - **`HouseHoldController.js`**: 가계부 관련 데이터 처리를 담당하는 컨트롤러로, 데이터베이스와의 상호작용을 처리합니다.
 - **`HouseHoldRoutes.js`**: 가계부 기능에 대한 API 라우트를 정의하여 클라이언트 요청을 적절한 컨트롤러로 전달합니다.
-
-### 주요 기능
-
-- 수입 및 지출 내역 추가, 수정, 삭제
-- 일별, 월별 내역 조회
-- 총 수입/지출 금액 표시
-- 메모 기능으로 각 날짜별 메모 작성
-- 키워드 내역 상세정보 검색
 
 ### 1.NPM 통합 설치 (Node.js환경): FullCalendar version: 6.1.15
 ```
@@ -94,9 +94,9 @@ HouseHold는 아래와 같이 FullCalendar를 커스터마이징하여
 - 사용 목적:
   - 날짜별로 수입과 지출의 합계를 구하여 UI에 표시합니다.
   - 모달 창과 날짜 셀 커스터마이징에 활용됩니다.
+
 📌 [이벤트 추가 및 삭제]
 (https://github.com/LittlePrince327/AICC_MyAssetPlan/blob/main/client/src/pages/HouseHold.jsx#L129-L177)
-
 - 이벤트 추가:
   - 사용자가 모달 창에서 수입 또는 지출 내역을 입력하면 handleSaveButtonClick 함수가 
 호출됩니다.
