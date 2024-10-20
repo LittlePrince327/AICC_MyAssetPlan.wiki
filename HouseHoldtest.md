@@ -53,7 +53,8 @@ HouseHold는 아래와 같이 FullCalendar를 커스터마이징하여
 📌 [풀 캘린더 컴포넌트] 
 (https://github.com/LittlePrince327/AICC_MyAssetPlan/blob/main/client/src/pages/HouseHold.jsx#L399-L413)
 
-링크의 포함된 코드와 같이 FullCalendar를 커스터마이징하여 가계부 기능에 필요한 다양한 요구 사항을 구현하였습니다. 주요 커스터마이징 포인트는 다음과 같습니다.
+링크의 포함된 코드와 같이 FullCalendar를 커스터마이징하여 가계부 기능에 필요한 다양한 요구 사항을 구현하였습니다.   
+주요 커스터마이징 포인트는 다음과 같습니다.
 
 - 플러그인 사용 및 초기 설정을 통한 캘린더 구성
 - 이벤트 데이터의 서버 연동 및 상태 관리
@@ -62,8 +63,8 @@ HouseHold는 아래와 같이 FullCalendar를 커스터마이징하여
 - 메모 및 검색 기능 등 부가 기능 구현
 
 1. 주요 플러그인 : 
- - dayGridPlugin: 월간 뷰를 제공하여 월별 수입/지출 내역을 확인할 수 있습니다.
- - interactionPlugin: 이벤트 선택 날짜 클릭 등의 사용자 상호작용을 지원하는 플러그인.
+ - `dayGridPlugin`: 월간 뷰를 제공하여 월별 수입/지출 내역을 확인할 수 있습니다.
+ - `interactionPlugin`: 이벤트 선택 날짜 클릭 등의 사용자 상호작용을 지원하는 플러그인.
 
 ###  Controller Code (server):
 📌 [이벤트 데이터 처리]    
@@ -71,9 +72,9 @@ HouseHold는 아래와 같이 FullCalendar를 커스터마이징하여
 
 - 이벤트 데이터 형식 변환: 서버에서 받아온 데이터를 FullCalendar에서  
 사용 가능한 형식으로 변환.
-- 수입/지출 구분: rp_part 값을 확인하여 수입은 '입금', 지출은 '출금'으로 구분합니다.
+- 수입/지출 구분: rp_part 값을 확인하여 수입은 '입금', 지출은 '출금'으로 구분합니다.  
 - 이벤트 상태 관리: events 상태에 모든 이벤트를 저장하고,  
-incomeEvents와 expenseEvents 상태로 수입과 지출 이벤트를 별도로 관리합니다.
+`incomeEvents`와 `expenseEvents` 상태로 수입과 지출 이벤트를 별도로 관리합니다.
 
 📌 [날짜 클릭 시 모달 창 표시]  
 (https://github.com/LittlePrince327/AICC_MyAssetPlan/blob/main/client/src/pages/HouseHold.jsx#L286-L306)
@@ -85,7 +86,7 @@ incomeEvents와 expenseEvents 상태로 수입과 지출 이벤트를 별도로 
 
 📌 [날짜 셀 커스터마이징]  
 (https://github.com/LittlePrince327/AICC_MyAssetPlan/blob/main/client/src/pages/HouseHold.jsx#L348-L368)
-- dayCellDidMount 함수: 각 날짜 셀에 해당 날짜의 총 수입과 지출 금액을 표시합니다.
+- `dayCellDidMount` 함수: 각 날짜 셀에 해당 날짜의 총 수입과 지출 금액을 표시합니다.
 - 커스터마이징 내용:
   - 날짜 셀 하단에 수입과 지출 금액을 각각 다른 스타일로 표시합니다.
   - ReactDOM을 사용하여 React 요소를 직접 날짜 셀에 렌더링합니다.
