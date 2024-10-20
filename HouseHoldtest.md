@@ -1,4 +1,4 @@
-# HouseHold 가계부 개요 
+# 1.HouseHold 가계부 개요 
 
 MAP 프로젝트는 가계부 페이지를 포함하고 있으며, 
 수입과 지출을 관리하고 분석할 수 있는 기능과 메모 편집 기능을 제공합니다. 
@@ -47,7 +47,7 @@ HouseHold는 아래와 같이 FullCalendar를 커스터마이징하여
  import dayGridPlugin from '@fullcalendar/daygrid';
  import interactionPlugin from '@fullcalendar/interaction';
 ```
-# HouseHold 세부사항 
+# 2.HouseHold 세부사항 
 ## FullCalendar 컴포넌트 설정 (client):
 
 📌 [풀 캘린더 컴포넌트] 
@@ -128,7 +128,7 @@ HouseHold는 아래와 같이 FullCalendar를 커스터마이징하여
 - isLoading 상태:
   - 데이터 로딩 중에는 로딩 스피너나 메시지를 표시하여 사용자에게 진행 상황을 안내합니다.
 
-##  참고 사항
+# 3. 참고 사항
 - 데이터 형식 일치: 날짜 및 금액의 형식을 통일하여 데이터 처리의 일관성을 유지하였습니다.
 - 에러 처리: 데이터 로딩, 저장, 삭제 시 발생할 수 있는 오류를 콘솔에 출력하고 사용자에게 안내할 수 있도록 예외 처리를 하였습니다.
 - 서버 통신: fetch API를 사용하여 서버와 통신하며, credentials: 'include' 옵션을 통해 인증 정보를 포함하였습니다.
