@@ -68,7 +68,7 @@ const redisClient = new Redis({
 - Socket.IO를 사용하여 클라이언트와 서버 간의 실시간 메시지 전송 및 익명 번호를 할당합니다.
 - 접속한 사용자마다 고유의 익명 번호를 부여받고, 해당 번호는 사용자가 접속하는 순서에 따라 증가합니다.
 
-📌 [메시지 전송 및 자동 삭제] (client에서 처리)
+📌 [메시지 전송 및 자동 삭제] (Client에서 처리)
 (https://github.com/LittlePrince327/AICC_MyAssetPlan/blob/main/client/src/pages/NewsTalk.jsx#L147-L158)
 - 사용자가 메시지를 입력하고 전송하면 sendMessage 이벤트가 발생하여 서버로 메시지가 전송됩니다.   
 메시지는 1분 후에 자동으로 삭제됩니다.
