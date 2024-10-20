@@ -1,4 +1,4 @@
-# 1.HouseHold 가계부 개요 
+## 1. HouseHold 가계부 개요 
 
 MAP 프로젝트는 가계부 페이지를 포함하고 있으며, 
 수입과 지출을 관리하고 분석할 수 있는 기능과 메모 편집 기능을 제공합니다. 
@@ -7,7 +7,7 @@ MAP 프로젝트는 가계부 페이지를 포함하고 있으며,
 HouseHold는 아래와 같이 FullCalendar를 커스터마이징하여 
 가계부 기능에 필요한 다양한 요구 사항을 구현하였습니다
 
-## 주요 기능
+### 주요 기능
 
 - 수입 및 지출 내역 추가, 수정, 삭제
 - 일별, 월별 내역 조회
@@ -15,7 +15,7 @@ HouseHold는 아래와 같이 FullCalendar를 커스터마이징하여
 - 메모 기능으로 각 날짜별 메모 작성
 - 키워드 내역 상세정보 검색
 
-## API 엔드포인트
+### API 엔드포인트
   | app  | HTTP Method | 설명            |
   |---------------|-------------|-----------------|
   | /api/household/HouseHold       | GET        | 가계부 내역 조회   | 
@@ -25,23 +25,23 @@ HouseHold는 아래와 같이 FullCalendar를 커스터마이징하여
   | /api/household/saveOrUpdateMemo      | POST         | 메모 저장 및 업데이트     |
   | /api/household/getMemo     | GET         | 메모조회     |
 
-## 클라이언트(Client)
+### 클라이언트(Client)
 
 - **`HouseHold.jsx`**: 가계부 페이지의 메인 React 컴포넌트로, 사용자가 수입/지출 내역을 입력하고 조회할 수 있는 UI를 제공합니다.
 - **`HouseHold.css`**: 가계부 페이지의 스타일을 정의한 CSS 파일입니다.
 
-## 서버(Server)
+### 서버(Server)
 
 - **`HouseHoldController.js`**: 가계부 관련 데이터 처리를 담당하는 컨트롤러로, 데이터베이스와의 상호작용을 처리합니다.
 - **`HouseHoldRoutes.js`**: 가계부 기능에 대한 API 라우트를 정의하여 클라이언트 요청을 적절한 컨트롤러로 전달합니다.
 
-### 1.NPM 통합 설치 (Node.js환경): FullCalendar version: 6.1.15
+#### 1.NPM 통합 설치 (Node.js환경): FullCalendar version: 6.1.15
 ```
   `npm install fullcalendar`  
   `npm install @fullcalendar/react`
 ``` 
 
-### 2. FullCalendar 모듈 임포트 (React환경):
+#### 2. FullCalendar 모듈 임포트 (React환경):
 ```
  import FullCalendar from '@fullcalendar/react';
  import dayGridPlugin from '@fullcalendar/daygrid';
