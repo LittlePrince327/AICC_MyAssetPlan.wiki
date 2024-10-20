@@ -17,12 +17,12 @@ HouseHold는 아래와 같이 FullCalendar를 커스터마이징하여
   | /api/household/saveOrUpdateMemo      | POST         | 메모 저장 및 업데이트     |
   | /api/household/getMemo     | GET         | 메모조회     |
 
-### 클라이언트(Client)
+## 클라이언트(Client)
 
 - **`HouseHold.jsx`**: 가계부 페이지의 메인 React 컴포넌트로, 사용자가 수입/지출 내역을 입력하고 조회할 수 있는 UI를 제공합니다.
 - **`HouseHold.css`**: 가계부 페이지의 스타일을 정의한 CSS 파일입니다.
 
-### 서버(Server)
+## 서버(Server)
 
 - **`HouseHoldController.js`**: 가계부 관련 데이터 처리를 담당하는 컨트롤러로, 데이터베이스와의 상호작용을 처리합니다.
 - **`HouseHoldRoutes.js`**: 가계부 기능에 대한 API 라우트를 정의하여 클라이언트 요청을 적절한 컨트롤러로 전달합니다.
@@ -53,8 +53,12 @@ HouseHold는 아래와 같이 FullCalendar를 커스터마이징하여
 1. 주요 플러그인 : 
  - dayGridPlugin: 월간 뷰를 제공하여 월별 수입/지출 내역을 확인할 수 있습니다.
  - interactionPlugin: 이벤트 선택 날짜 클릭 등의 사용자 상호작용을 지원하는 플러그인.
+
+2. 풀 캘린더 컴포넌트 : 
+ 캘린더 참조 설정, 사용 플러그인, 초기 뷰:월간, 시간대 설정 (local), 
+ 초기 날짜:오늘 (처음 랜더링 DB에 맞춰 시간 제거),이벤트 목록,
+ 날짜 클릭 시 호출(세부내역 모달),날짜 셀 마운트 후 호출, 왼쪽:이전/다음 버튼(전달,다음 달) 
 https://github.com/LittlePrince327/AICC_MyAssetPlan/blob/main/client/src/pages/HouseHold.jsx#L399-L413
 
-https://github.com/LittlePrince327/AICC_MyAssetPlan/blob/main/server/src/controllers/HouseHoldController.js
 
 ##  Controller Code (server):
