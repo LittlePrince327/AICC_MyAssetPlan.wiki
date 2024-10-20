@@ -49,6 +49,12 @@ HouseHold는 아래와 같이 FullCalendar를 커스터마이징하여
 ```
 
 ## FullCalendar 컴포넌트 설정 (client):
+
+1. 주요 플러그인 : 
+ - dayGridPlugin: 월간 뷰를 제공하여 월별 수입/지출 내역을 확인할 수 있습니다.
+ - interactionPlugin: 이벤트 선택 날짜 클릭 등의 사용자 상호작용을 지원하는 플러그인.
+https://github.com/LittlePrince327/AICC_MyAssetPlan/blob/main/client/src/pages/HouseHold.jsx#L399-L413
+
 https://github.com/LittlePrince327/AICC_MyAssetPlan/blob/main/server/src/controllers/HouseHoldController.js
 
 ##  Controller Code (server):
