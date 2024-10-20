@@ -58,7 +58,8 @@ HouseHold는 아래와 같이 FullCalendar를 커스터마이징하여
  캘린더 참조 설정, 사용 플러그인, 초기 뷰:월간, 시간대 설정 (local), 
  초기 날짜:오늘 (처음 랜더링 DB에 맞춰 시간 제거),이벤트 목록,
  날짜 클릭 시 호출(세부내역 모달),날짜 셀 마운트 후 호출, 왼쪽:이전/다음 버튼(전달,다음 달) 
-https://github.com/LittlePrince327/AICC_MyAssetPlan/blob/main/client/src/pages/HouseHold.jsx#L399-L413
+📌 [풀 캘린더 컴포넌트] : (https://github.com/LittlePrince327/AICC_MyAssetPlan/blob/main/client/src/pages/HouseHold.jsx#L399-L413)
+
 
 
 ##  Controller Code (server):
