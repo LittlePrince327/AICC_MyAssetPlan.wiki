@@ -67,7 +67,14 @@ HouseHold는 아래와 같이 FullCalendar를 커스터마이징하여
 
 ##  Controller Code (server):
 📌 [이벤트 데이터 처리]
+(https://github.com/LittlePrince327/AICC_MyAssetPlan/blob/main/client/src/pages/HouseHold.jsx#L52-L64)
+
+- 이벤트 데이터 형식 변환: 서버에서 받아온 데이터를 FullCalendar에서 사용 가능한 형식으로 변환.
+- 수입/지출 구분: rp_part 값을 확인하여 수입은 '입금', 지출은 '출금'으로 구분합니다.
+- 이벤트 상태 관리: events 상태에 모든 이벤트를 저장하고, incomeEvents와 expenseEvents 상태로 수입과 지출 이벤트를 별도로 관리합니다.
+
 📌 [날짜 클릭 시 모달 창 표시]
+(https://github.com/LittlePrince327/AICC_MyAssetPlan/blob/main/client/src/pages/HouseHold.jsx#L286-L306)
 📌 [날짜 셀 커스터마이징]
 📌 [총 수입/지출 금액 계산]
 📌 [메모 기능 구현]
