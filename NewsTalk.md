@@ -21,7 +21,14 @@ Redis를 이용한 세션 관리 및 Socket.IO를 통한 실시간 통신을 지
   | /api/auth/login       | POST        | 로그인 처리       |
   | /api/auth/logout     | POST         | 로그아웃 처리    |
 
-### 클라이언트(Client)
+## 클라이언트(Client)
 `NewsTalk.jsx`: 익명 채팅 UI를 제공하는 React 컴포넌트입니다. 
 사용자는 실시간 메시지를 주고받을 수 있으며, 서버로부터 익명 번호를 할당받습니다.  
   `NewsTalk.css`: 채팅 UI를 위한 스타일이 정의되어 있습니다.
+
+## 서버(Server)
+`app.js`: 서버의 메인 파일로, Express 기반의 서버 설정을 포함하고 있으며,  
+Socket.IO와 Redis Pub/Sub을 이용하여 실시간 채팅 기능을 구현합니다.  
+`socket.io`: 클라이언트와 서버 간의 실시간 통신을 관리하며,  
+사용자가 채팅방에 접속할 때 익명 번호를 할당하고 메시지를 주고받습니다.  
+ioredis: Redis를 사용하여 세션을 관리하고 Pub/Sub을 통한 메시지 브로드캐스트를 처리합니다.
