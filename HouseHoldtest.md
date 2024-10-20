@@ -48,7 +48,7 @@ HouseHold는 아래와 같이 FullCalendar를 커스터마이징하여
  import interactionPlugin from '@fullcalendar/interaction';
 ```
 
-##  Client FullCalendar 컴포넌트 설정 (client):
+## FullCalendar 컴포넌트 설정 (client):
 https://github.com/LittlePrince327/AICC_MyAssetPlan/blob/main/server/src/controllers/HouseHoldController.js
 
-##  Controller Code (server)
+##  Controller Code (server):
