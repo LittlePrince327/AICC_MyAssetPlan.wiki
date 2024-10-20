@@ -1,4 +1,4 @@
-## HouseHold 가계부 개요 
+# HouseHold 가계부 개요 
 
 MAP 프로젝트는 가계부 페이지를 포함하고 있으며, 
 수입과 지출을 관리하고 분석할 수 있는 기능과 메모 편집 기능을 제공합니다. 
@@ -7,7 +7,7 @@ MAP 프로젝트는 가계부 페이지를 포함하고 있으며,
 HouseHold는 아래와 같이 FullCalendar를 커스터마이징하여 
 가계부 기능에 필요한 다양한 요구 사항을 구현하였습니다
 
-### 주요 기능
+## 주요 기능
 
 - 수입 및 지출 내역 추가, 수정, 삭제
 - 일별, 월별 내역 조회
@@ -41,13 +41,13 @@ HouseHold는 아래와 같이 FullCalendar를 커스터마이징하여
   `npm install @fullcalendar/react`
 ``` 
 
-### 2. FullCalendar 모듈 입포트 (React환경):
+### 2. FullCalendar 모듈 임포트 (React환경):
 ```
  import FullCalendar from '@fullcalendar/react';
  import dayGridPlugin from '@fullcalendar/daygrid';
  import interactionPlugin from '@fullcalendar/interaction';
 ```
-
+# HouseHold 세부사항 
 ## FullCalendar 컴포넌트 설정 (client):
 
 📌 [풀 캘린더 컴포넌트] 
