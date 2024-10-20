@@ -1,5 +1,5 @@
 ## AI를 통한 증시 정보 제공 시스템
-[GPT2LHMHeadModel_todaynews.ipynb](server/src/algorithm/chatbot/GPT2LHMHeadModel_todaynews.ipynb)
+[GPT2LHMHeadModel_todaynews.ipynb(https://github.com/LittlePrince327/AICC_MyAssetPlan/blob/main/server/src/algorithm/chatbot/GPT2LHMHeadModel_todaynews.ipynb)
 
 이 시스템은 **Stock**으로 분류되고 **"증시"** 엔터티가 있는 뉴스에서 증시 정보를 가져와 사용자에게 제공합니다. 
 
