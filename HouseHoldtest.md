@@ -35,7 +35,7 @@ HouseHold는 아래와 같이 FullCalendar를 커스터마이징하여
 - **`HouseHoldController.js`**: 가계부 관련 데이터 처리를 담당하는 컨트롤러로, 데이터베이스와의 상호작용을 처리합니다.
 - **`HouseHoldRoutes.js`**: 가계부 기능에 대한 API 라우트를 정의하여 클라이언트 요청을 적절한 컨트롤러로 전달합니다.
 
-#### 1.NPM 통합 설치 (Node.js환경): FullCalendar version: 6.1.15
+#### 1. NPM 통합 설치 (Node.js환경): FullCalendar version: 6.1.15
 ```
   `npm install fullcalendar`  
   `npm install @fullcalendar/react`
@@ -47,8 +47,8 @@ HouseHold는 아래와 같이 FullCalendar를 커스터마이징하여
  import dayGridPlugin from '@fullcalendar/daygrid';
  import interactionPlugin from '@fullcalendar/interaction';
 ```
-# 2.HouseHold 세부사항 
-## FullCalendar 컴포넌트 설정 (client):
+## 2. HouseHold 세부사항 
+### FullCalendar 컴포넌트 설정 (client):
 
 📌 [풀 캘린더 컴포넌트] 
 (https://github.com/LittlePrince327/AICC_MyAssetPlan/blob/main/client/src/pages/HouseHold.jsx#L399-L413)
@@ -65,7 +65,7 @@ HouseHold는 아래와 같이 FullCalendar를 커스터마이징하여
  - dayGridPlugin: 월간 뷰를 제공하여 월별 수입/지출 내역을 확인할 수 있습니다.
  - interactionPlugin: 이벤트 선택 날짜 클릭 등의 사용자 상호작용을 지원하는 플러그인.
 
-##  Controller Code (server):
+###  Controller Code (server):
 📌 [이벤트 데이터 처리]
 (https://github.com/LittlePrince327/AICC_MyAssetPlan/blob/main/client/src/pages/HouseHold.jsx#L52-L64)
 
@@ -128,7 +128,7 @@ HouseHold는 아래와 같이 FullCalendar를 커스터마이징하여
 - isLoading 상태:
   - 데이터 로딩 중에는 로딩 스피너나 메시지를 표시하여 사용자에게 진행 상황을 안내합니다.
 
-# 3. 참고 사항
+## 3. 참고 사항
 - 데이터 형식 일치: 날짜 및 금액의 형식을 통일하여 데이터 처리의 일관성을 유지하였습니다.
 - 에러 처리: 데이터 로딩, 저장, 삭제 시 발생할 수 있는 오류를 콘솔에 출력하고 사용자에게 안내할 수 있도록 예외 처리를 하였습니다.
 - 서버 통신: fetch API를 사용하여 서버와 통신하며, credentials: 'include' 옵션을 통해 인증 정보를 포함하였습니다.
