@@ -46,7 +46,7 @@ ARIMA, SARIMA, Prophet, GRU, Exponential Smoothing, Seq2Seq, TFT, Support Vector
 
    파라미터로 사용된 경제지표
    
-   사리마만 다른 경제지표로 학습하여 주가예측을 진행했다.
+   사리마만 다른 경제지표로 학습하여 주가예측을 진행했습니다.
    - **소비자 물가 지수 (CPI)**
    - **실업률**
    - **연방 준비제도 금리**
