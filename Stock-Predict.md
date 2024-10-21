@@ -125,15 +125,60 @@ ARIMA, SARIMA, Prophet, GRU, Exponential Smoothing, Seq2Seq, TFT, Support Vector
 | 애플       | SARIMA               |     12.34 |  12.34 |  10.47 | 0.52  |
 
 # 4. 학습 및 추론 파일
-[Apple_predict_model_traing.ipynb](https://github.com/LittlePrince327/AICC_MyAssetPlan/blob/main/server/src/algorithm/stock_predict/regression_predict/regression_apple_sarima.ipynb)
+[Apple_predict_model_traing.ipynb (애플 학습 파일)](https://github.com/LittlePrince327/AICC_MyAssetPlan/blob/main/server/src/algorithm/stock_predict/regression_predict/regression_apple_sarima.ipynb)
 
-[Bitcoin_predict_model_traing.ipynb](https://github.com/LittlePrince327/AICC_MyAssetPlan/blob/main/server/src/algorithm/stock_predict/regression_predict/regression_bitcoin_sarima.ipynb)
+[Bitcoin_predict_model_traing.ipynb (비트코인 학습 파일)](https://github.com/LittlePrince327/AICC_MyAssetPlan/blob/main/server/src/algorithm/stock_predict/regression_predict/regression_bitcoin_sarima.ipynb)
 
 [DB_update.py (SARIMA 예측 함수)](https://github.com/LittlePrince327/AICC_MyAssetPlan/blob/main/map_database/DB_update.py#L907-L947)
 
 [DB_update.py (XGBoost 예측 함수)](https://github.com/LittlePrince327/AICC_MyAssetPlan/blob/main/map_database/DB_update.py#L891-L905)
 
 
-
-
 # 5. Sarima
+## 1. 데이터 수집
+
+**기간**: 2021년 1월 2일 ~ 2024년 8월 24일
+
+**수집된 주가 관련 지표**:
+- **소비자 물가 지수 (CPI)**: 시장에서 소비자가 구매하는 상품과 서비스의 가격 변동을 측정한 지수.
+- **실업률**: 전체 경제 인구에서 일할 의사와 능력이 있으나 직업을 구하지 못한 사람들의 비율.
+- **연방 준비제도 금리**: 미국 중앙은행이 설정한 기준 금리로, 금융 시장에 중요한 영향을 미침.
+- **달러 환율**: 미국 달러와 다른 통화 간의 환율.
+- **소비자 신뢰 지수**: 소비자들이 경제 상황에 대해 얼마나 낙관적 또는 비관적인지 나타내는 지표.
+- **산업 생산 지수**: 제조업, 광업, 전기, 가스 등의 산업 생산 활동을 반영한 지수.
+
+## 2. 데이터 전처리
+
+- **목적**: 학습에 사용할 데이터를 효과적으로 관리하고 분석하기 위해 특정 기간의 데이터를 필터링합니다.
+- **과정**: 
+   - **시작 날짜**와 **끝 날짜**를 설정하여 해당 기간 내의 데이터를 추출합니다.
+   - 불필요한 데이터, 결측값, 이상치를 처리하고, 모델 학습에 적합한 형태로 데이터를 준비합니다.
+   - 시간 순서에 따라 데이터 정렬 및 필요한 경우 파생 변수를 생성하여 추가합니다.
+
+## 3. 학습
+
+- **모델 설정**: SARIMA 모델을 기반으로 시계열 데이터를 학습합니다.
+   - **비계설정 (p, d, q)**: 비계열 모형의 파라미터 설정
+     - `p`: 자기회귀(AR) 항의 차수
+     - `d`: 차분을 통해 데이터를 정상화하는 차수
+     - `q`: 이동 평균(MA) 항의 차수
+   - **계절성 파라미터 (P, D, Q)**: 계절성을 반영하는 추가 파라미터 설정
+     - `P`: 계절 자기회귀 항의 차수
+     - `D`: 계절 차분 차수
+     - `Q`: 계절 이동 평균 항의 차수
+   - 설정된 파라미터에 따라 모델을 적합시킵니다.
+
+## 4. 평가지표
+
+- **모델 성능을 분석하기 위한 주요 평가지표**:
+   - **MAE (Mean Absolute Error)**: 실제값과 예측값 사이의 절대 오차 평균
+   - **MSE (Mean Squared Error)**: 오차 제곱의 평균으로, 큰 오차에 더 민감하게 반응
+   - **RMSE (Root Mean Squared Error)**: MSE의 제곱근으로, 데이터의 단위를 유지하며 오차를 측정
+   - **R² (R-squared)**: 모델의 설명력을 나타내는 지표로, 1에 가까울수록 더 높은 설명력을 가짐
+- 각 지표를 통해 예측값과 실제값 간의 차이를 분석하고, 모델의 예측 성능을 평가합니다.
+
+## 5. 모델 저장
+
+- 학습된 모델을 **pkl 파일**로 저장하여 재사용할 수 있도록 합니다.
+  - 모델 저장 방식: Python의 `pickle` 라이브러리를 사용하여 모델 객체를 직렬화(serialize)한 후 저장.
+  - 저장된 모델은 추후 새로운 데이터에 대한 예측에 사용될 수 있습니다.
