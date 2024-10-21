@@ -172,7 +172,7 @@ ARIMA, SARIMA, Prophet, GRU, Exponential Smoothing, Seq2Seq, TFT, Support Vector
 
 ## 모델 성능을 분석하기 위한 주요 평가지표
 
-- MAE MSE RMSE R²
+- **MAE**, **MSE**, **RMSE**, **R²**
 
 각 지표를 통해 예측값과 실제값 간의 차이를 분석하고, 모델의 예측 성능을 평가합니다.
 
