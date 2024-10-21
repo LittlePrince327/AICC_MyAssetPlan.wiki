@@ -1,4 +1,4 @@
-# 데이터 수집
+# 전체 데이터 수집
 
 * **pykrx** : [Library git Link](https://github.com/sharebook-kr/pykrx, "pykrx")
 * **yfinance** : [Library git Link](https://github.com/ranaroussi/yfinance, "yfinance")
