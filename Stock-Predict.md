@@ -129,6 +129,7 @@ ARIMA, SARIMA, Prophet, GRU, Exponential Smoothing, Seq2Seq, TFT, Support Vector
 
 [Bitcoin_predict_model_traing.ipynb](../AICC_MyAssetPlan/server/src/algorithm/stock_predict/regression_predict/Bitcoin_predict_model_traing.ipynb)
 
-[DB_update.py](../AICC_MyAssetPlan/map_database/DB_update.py)
+[DB_update.py](../../map_database/DB_update.py)
+
 
 # 5. Sarima
