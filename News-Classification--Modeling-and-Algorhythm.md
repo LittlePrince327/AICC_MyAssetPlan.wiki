@@ -55,3 +55,8 @@ for date, change in stock_data['Change (%)'].items():
 | Keyword   | Samsung   | 0.50     | 0.33      | 0.30   | 0.31     |
 | Keyword   | Apple     | 0.47     | 0.33      | 0.30   | 0.32     |
 | Keyword   | Bitcoin   | 0.35     | 0.34      | 0.23   | 0.27     |
+
+
+## 5. Kiword Classification
+
+## 6. 결론
