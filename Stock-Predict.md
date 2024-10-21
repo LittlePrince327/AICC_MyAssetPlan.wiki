@@ -125,9 +125,9 @@ ARIMA, SARIMA, Prophet, GRU, Exponential Smoothing, Seq2Seq, TFT, Support Vector
 | 애플       | SARIMA               |     12.34 |  12.34 |  10.47 | 0.52  |
 
 # 4. 학습 및 추론 파일
-[Apple_predict_model_traing.ipynb](../AICC_MyAssetPlan/server/src/algorithm/stock_predict/regression_predict/Apple_predict_model_traing.ipynb)
+[Apple_predict_model_traing.ipynb](https://github.com/LittlePrince327/AICC_MyAssetPlan/blob/main/server/src/algorithm/stock_predict/regression_predict/regression_apple_sarima.ipynb)
 
-[Bitcoin_predict_model_traing.ipynb](../AICC_MyAssetPlan/server/src/algorithm/stock_predict/regression_predict/Bitcoin_predict_model_traing.ipynb)
+[Bitcoin_predict_model_traing.ipynb](https://github.com/LittlePrince327/AICC_MyAssetPlan/blob/main/server/src/algorithm/stock_predict/regression_predict/regression_bitcoin_sarima.ipynb)
 
 [DB_update.py](https://github.com/LittlePrince327/AICC_MyAssetPlan/blob/main/map_database/DB_update.py)
 
