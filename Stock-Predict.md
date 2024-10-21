@@ -123,3 +123,12 @@ ARIMA, SARIMA, Prophet, GRU, Exponential Smoothing, Seq2Seq, TFT, Support Vector
 | 애플       | TFT                  |        0 |   0.05 |   0.05 | 0.79  |
 | 애플       | XGBoost              |      2.65 |   1.63 |   1.02 | 0.99  |
 | 애플       | SARIMA               |     12.34 |  12.34 |  10.47 | 0.52  |
+
+# 4. 학습 및 추론 파일
+[Apple_predict_model_traing.ipynb](../AICC_MyAssetPlan/server/src/algorithm/stock_predict/regression_predict/Apple_predict_model_traing.ipynb)
+
+[Bitcoin_predict_model_traing.ipynb](../AICC_MyAssetPlan/server/src/algorithm/stock_predict/regression_predict/Bitcoin_predict_model_traing.ipynb)
+
+[DB_update.py](../AICC_MyAssetPlan/map_database/DB_update.py)
+
+# 5. Sarima
