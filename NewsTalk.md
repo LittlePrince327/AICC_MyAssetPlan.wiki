@@ -70,7 +70,7 @@ const redisClient = new Redis({
 📌 [메시지 전송 및 자동 삭제](https://github.com/LittlePrince327/AICC_MyAssetPlan/blob/main/client/src/pages/NewsTalk.jsx#L147-L158)
  (Client에서 처리)
 - 사용자가 메시지를 입력하고 전송하면 sendMessage 이벤트가 발생하여 서버로 메시지가 전송됩니다.   
-메시지는 1분 후에 자동으로 삭제됩니다.
+메시지는 24시간 후에 자동으로 삭제됩니다.
 
 📌 [Redis Pub/Sub을 통한 메시지 브로드캐스팅](https://github.com/LittlePrince327/AICC_MyAssetPlan/blob/main/server/app.js#L152-L161)
 - Redis Pub/Sub을 이용해 클라이언트가 전송한 메시지를 서버에서 모든 클라이언트에게 브로드캐스트합니다.
