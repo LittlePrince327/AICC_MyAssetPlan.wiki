@@ -1,9 +1,9 @@
 ## URL 구조
 | **app:accounts**  | **HTTP Method** | **설명**           | **로그인 권한 필요** | **관리자 권한 필요** |
 |---------------|:---------------:|:------------------:|:--------------------:|:--------------------:|
-| /api/mypage/defaultdata  | GET            | 회원정보 불러오기   |           v          |                      |
-| /api/mypage/datasubmit  | PUT  | 회원정보 수정   |          v           |                      |
-| /api/mypage/  | DELETE  | 회원탈퇴  |          v           |                      |
+| /api/mypage/defaultdata  | GET            | 회원정보 불러오기   |           ✅          |                      |
+| /api/mypage/datasubmit  | PUT  | 회원정보 수정   |          ✅           |                      |
+| /api/mypage/  | DELETE  | 회원탈퇴  |          ✅           |                      |
 
 
 
