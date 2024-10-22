@@ -2,8 +2,8 @@
 | **app:accounts**       | **HTTP Method** | **설명**           | **로그인 권한 필요** | **관리자 권한 필요** |
 |---------------|-----------------|--------------------|----------------------|----------------------|
 | /api/register/usercheckcode  |      POST      | 이메일 중복 확인   |                      |                      |
-| /api/register/userconfirmcode  | POST | 인증코드 확인   |                      |                      |
-| /api/register/userdata        | POST | 회원정보 저장   |                      |                      |
+| /api/register/userconfirmcode  |      POST      | 인증코드 확인   |                      |                      |
+| /api/register/userdata        |      POST      | 회원정보 저장   |                      |                      |
 
 # 기능구성 및 상세설명
 
