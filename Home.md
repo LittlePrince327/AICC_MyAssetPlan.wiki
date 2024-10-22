@@ -1,1 +1,3 @@
-Welcome to the AICC_MyAssetPlan wiki!
+AICC 웹 서비스 개발 부트캠프 MAP 프로젝트 GitHub Wiki 입니다. 
+
+우측의 리스트를 통해 기능에 대한 상세 설명을 확인하실 수 있습니다.
