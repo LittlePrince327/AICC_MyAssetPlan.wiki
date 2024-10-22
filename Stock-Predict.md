@@ -148,7 +148,7 @@ ARIMA, SARIMA, Prophet, GRU, Exponential Smoothing, Seq2Seq, TFT, Support Vector
 - **목적**: XGBoost는 시계열 데이터를 인식하지 못하여 인식할 수 있도록 합니다.
 - **과정**: 
    - **Shift 기법**을 적용시켜 과거의 데이터를 예측할 데이터의 입력 값으로 설정하는 방법으로 컬럼을 새로 만들어 입력 값으로 사용합니다.
-   - Shift 기법 : 데이터 값들을 약간 조정해 모델이 더 정확하게 예측할 수 있도록 도와주는 방법
+
 ## 3. 학습
 - **GridSearch**  : GridSearch를 통해 최적의 파라미터를 찾았습니다.
 - **교차검증** : 보다 부족한 데이터를 교차검증을 통해 해결했습니다.
