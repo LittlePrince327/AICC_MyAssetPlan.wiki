@@ -141,7 +141,7 @@ ARIMA, SARIMA, Prophet, GRU, Exponential Smoothing, Seq2Seq, TFT, Support Vector
 **학습 데이터 기간**: 2014년 9월 17일 ~ 2024년 8월 24일
 
 **수집된 주가 관련 지표**:
-- ** 주가(삼성전자) 일단위 가격 **
+- **주가(삼성전자) 일단위 가격**
 
 ## 2. 데이터 전처리
 
