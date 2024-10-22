@@ -54,7 +54,7 @@ for date, change in stock_data['Change (%)'].items():
 
 3. Accuracy를 기준으로 좋은 모델을 저장
 
-4. Kf-DeBERTa-safetensors 확장자로 모델 저장 / 
+4. Kf-DeBERTa-safetensors 확장자로 모델 저장 
 
 ## 5. 모델 성능 평가 지표
 
