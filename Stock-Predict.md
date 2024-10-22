@@ -125,30 +125,32 @@ ARIMA, SARIMA, Prophet, GRU, Exponential Smoothing, Seq2Seq, TFT, Support Vector
 | 애플       | SARIMA               |     12.34 |  12.34 |  10.47 | 0.52  |
 
 # 4. 학습 및 추론 파일
-[Apple_predict_model_traing.ipynb (애플 학습 파일)](https://github.com/LittlePrince327/AICC_MyAssetPlan/blob/main/server/src/algorithm/stock_predict/regression_predict/regression_apple_sarima.ipynb)
+📌 [Apple_predict_model_traing.ipynb (애플 학습 파일)](https://github.com/LittlePrince327/AICC_MyAssetPlan/blob/main/server/src/algorithm/stock_predict/regression_predict/regression_apple_sarima.ipynb)
 
-[Bitcoin_predict_model_traing.ipynb (비트코인 학습 파일)](https://github.com/LittlePrince327/AICC_MyAssetPlan/blob/main/server/src/algorithm/stock_predict/regression_predict/regression_bitcoin_sarima.ipynb)
+📌 [Bitcoin_predict_model_traing.ipynb (비트코인 학습 파일)](https://github.com/LittlePrince327/AICC_MyAssetPlan/blob/main/server/src/algorithm/stock_predict/regression_predict/regression_bitcoin_sarima.ipynb)
 
-[DB_update.py (SARIMA 예측 함수)](https://github.com/LittlePrince327/AICC_MyAssetPlan/blob/main/map_database/DB_update.py#L907-L947)
+📌 [DB_update.py (SARIMA 예측 함수)](https://github.com/LittlePrince327/AICC_MyAssetPlan/blob/main/map_database/DB_update.py#L907-L947)
 
-[DB_update.py (XGBoost 예측 함수)](https://github.com/LittlePrince327/AICC_MyAssetPlan/blob/main/map_database/DB_update.py#L891-L905)
+📌 [DB_update.py (XGBoost 예측 함수)](https://github.com/LittlePrince327/AICC_MyAssetPlan/blob/main/map_database/DB_update.py#L891-L905)
 
-# . XGBoost
+# 5. XGBoost
 ## 1. 데이터 수집
 
 **학습 데이터 기간**: 2014년 9월 17일 ~ 2024년 8월 24일
 
 **수집된 주가 관련 지표**:
-- ** 주가(애플, 비트코인) 일단위 가격
+- ** 주가(삼성전자) 일단위 가격 **
 
 ## 2. 데이터 전처리
 
 - **목적**: XGBoost는 시계열 데이터를 인식하지 못하여 인식할 수 있도록 합니다.
 - **과정**: 
    - **Shift 기법**을 적용시켜 과거의 데이터를 예측할 데이터의 입력 값으로 설정하는 방법으로 컬럼을 새로 만들어 입력 값으로 사용합니다.
-
+   - Shift 기법 : 데이터 값들을 약간 조정해 모델이 더 정확하게 예측할 수 있도록 도와주는 방법
 ## 3. 학습
-
+- **GridSearch**  : GridSearch를 통해 최적의 파라미터를 찾았습니다.
+- **교차검증** : 보다 부족한 데이터를 교차검증을 통해 해결했습니다.
+- **neg_mean_squared_error** : MSE의 부호를 반대로 하여 작은 값을 찾는 평가지표로 GridSearch의 파라미터를 평가합니다.
 - **모델 설정**: XGBoost 모델을 기반으로 Shift 기법을 사용하여 시계열 데이터를 학습합니다.
 
 ## 4. 평가지표
@@ -158,7 +160,6 @@ ARIMA, SARIMA, Prophet, GRU, Exponential Smoothing, Seq2Seq, TFT, Support Vector
 각 지표를 통해 예측값과 실제값 간의 차이를 분석하고, 모델의 예측 성능을 평가합니다.
 
 ---
-
 | 자산     | 모델   | MAE     | MSE       | RMSE    | R²   |
 |----------|--------|---------|-----------|---------|------|
 | 삼성전자 | XGBoost | 83961280.50064681 | 9163.038824573801 | 7857.725966631356 | -1.1308577596526548 |
@@ -169,7 +170,7 @@ ARIMA, SARIMA, Prophet, GRU, Exponential Smoothing, Seq2Seq, TFT, Support Vector
   - 모델 저장 방식: Python의 `pickle` 라이브러리를 사용하여 모델 객체를 직렬화(serialize)한 후 저장.
   - 저장된 모델은 추후 새로운 데이터에 대한 예측에 사용될 수 있습니다.
 
-# 5. Sarima
+# 6. Sarima
 ## 1. 데이터 수집
 
 **학습 데이터 기간**: 2021년 1월 2일 ~ 2024년 8월 24일
@@ -223,6 +224,3 @@ ARIMA, SARIMA, Prophet, GRU, Exponential Smoothing, Seq2Seq, TFT, Support Vector
 - 학습된 모델을 **pkl 파일**로 저장하여 재사용할 수 있도록 합니다.
   - 모델 저장 방식: Python의 `pickle` 라이브러리를 사용하여 모델 객체를 직렬화(serialize)한 후 저장.
   - 저장된 모델은 추후 새로운 데이터에 대한 예측에 사용될 수 있습니다.
-
-
-📌 
