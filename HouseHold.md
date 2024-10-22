@@ -17,13 +17,13 @@ HouseHold는 아래와 같이 FullCalendar를 커스터마이징하여
 
 ### API 엔드포인트
  | app:accounts  | HTTP Method | 설명            | 로그인 권한 필요 | 관리자 권한 필요 |
-|---------------|:-------------:|-----------------|:------------------:|:------------------:|
+|---------------|:-------------:|:-----------------:|:------------------:|:------------------:|
   | /api/household/HouseHold       | GET        | 가계부 내역 조회   | ✅                |                  |
   | /api/household/addHouseHoldData        | POST        | 새로운 내역 추가        |✅                |                  |
   | /api/household/searchHouseHoldData     | PUT         | 검색어 기반 데이터 조회     |✅                |                 |
   | /api/household/deleteHouseHoldData     | DELETE         | 입출금 내역 삭제     |✅                |                  |
   | /api/household/saveOrUpdateMemo      | POST         | 메모 저장 및 업데이트     |✅                |                 |
-  | /api/household/getMemo     | GET         | 메모조회     |✅                | ✅                 |
+  | /api/household/getMemo     | GET         | 메모조회     |✅                |                  |
 
 ### 클라이언트(Client)
 
