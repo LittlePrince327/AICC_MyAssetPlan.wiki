@@ -32,9 +32,25 @@ for date, change in stock_data['Change (%)'].items():
             result['날짜'].append(date.date())
             result['분류'].append('중립')
 ```
+| 모델         | 자산        | 데이터 편향 해결방법        |
+|--------------|-------------|-------------------|
+| Kf-DeBERTa   | Samsung   | 오버샘플링 호재/악재 * 1.9   |
+| Kf-DeBERTa   | Apple       | 오버샘플링 호재/악재 * 1.2   |
+| Kf-DeBERTa   | Bitcoin   | 오버샘플링 호재/악재 * 1.9   |
+| Kc-BERT      | Samsung   | 오버샘플링 호재 * 1.25 /악재 * 1.35   |
+| Kc-BERT      | Apple       | 오버샘플링 |
+| Kc-BERT      | Bitcoin   | 오버샘플링 |
+
 
 
 ## 3. 학습
+1. GridSearch를 통한 최적의 파라미터 찾기
+
+2. 과적합 및 과소적합 & 혼동행렬에 값이 0이 없는 파라미터 설정
+
+3. Accuracy를 기준으로 좋은 모델을 저장
+
+4. Kf-DeBERTa-safetensors 확장자로 모델 저장 / 
 
 ## 4. 모델 성능 평가 지표
 
@@ -61,6 +77,21 @@ for date, change in stock_data['Change (%)'].items():
 | Keyword   | Bitcoin   | 0.35     | 0.34      | 0.23   | 0.27     |
 
 
-## 5. Kiword Classification
+## 5. Keyword Classification
+뉴스에서 자주 등장한 단어를 "호재" 혹은 "악재"로 분류하여 해당 뉴스 요약문에 어느 단어가 많이 포함돼 있는지에 따라 "호재", "악재"로 분류했다.
+
+nagative_word의 3 단어 이상 겹치면 "악재", posative_word의 3 단어 이상 겹치면 "호재"로 그밖의 중복되거나 포함되지 않으면 "부정확"으로 분류했다.
 
 ## 6. 결론
+데이터를 직접 라벨링도 한게 아니고, 학습데이터 수가 적다보니 실제 결과값이 만족스럽지못했다.
+
+4%의 기준으로 호재/악재로 분류를 나누기보단 직접 라벨링하고, 데이터 수도 증가시켜야 올바른 학습이 이루어지겠다.
+
+평가지표가 가장 좋게 나온 Kf-DeBERTa모델도 그렇다보니 모델 하나만으로 서비스하기 어려웠다.
+
+그래서 Kf-DeBERTa, KcBERT 모델 두개를 동시에 쓰며, Keyword Classification까지 사용하여 Accuracy, F1-Score를 높였다.
+
+Keyword Classification 결과와 앞서 Kf-DeBERTa, KcBERT 모델 중 하나를 겹치면 최종 분류했다.
+
+<img src="https://github.com/user-attachments/assets/1d258b51-88ce-4cc7-909d-50cdaf39bc8b" width="800"/>
+
