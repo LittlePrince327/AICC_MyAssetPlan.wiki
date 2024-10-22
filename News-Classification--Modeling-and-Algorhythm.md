@@ -11,8 +11,8 @@
 - 여러 한국어 기반 AI 모델을 평가하고, 성능을 비교하여 최적의 모델 선정
 
 ## 2. 파일 경로
-[Samsung_News_model_traing.ipynb (삼성전자 학습 파일)](https://github.com/LittlePrince327/AICC_MyAssetPlan/blob/junwoo/server/src/algorithm/stock_predict/news_predict/news_KF-DeBERTa_samsung_addData.ipynb)
-
+[Samsung_News_model_traing.ipynb](https://github.com/LittlePrince327/AICC_MyAssetPlan/blob/junwoo/server/src/algorithm/stock_predict/news_predict/news_KF-DeBERTa_samsung_addData.ipynb)
+(삼성전자 학습 파일)
 
 ## 3. 데이터 전처리
 
