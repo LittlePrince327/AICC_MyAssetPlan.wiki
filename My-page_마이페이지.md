@@ -13,7 +13,8 @@
 - 📌 [회원탈퇴](#회원탈퇴)
 
 ---
-![image](https://github.com/user-attachments/assets/b805ce71-ebf1-4dfa-8223-e33dd1d23bff)
+
+<img src="https://github.com/user-attachments/assets/b805ce71-ebf1-4dfa-8223-e33dd1d23bff" width="1000" style="display: block; margin: 0 auto;" />
 
 ## 📌 회원정보 불러오기
 1. **[FE]** 화면에 표시할 사용자 정보를 미리 변수로 설정해 둡니다.
@@ -24,7 +25,7 @@
 
 ---
 
-![image](https://github.com/user-attachments/assets/2be177af-d130-4036-b061-51b645f0638d)
+<img src="https://github.com/user-attachments/assets/2be177af-d130-4036-b061-51b645f0638d" width="1000" style="display: block; margin: 0 auto;" />
 
 ## 📌 회원정보 수정사항 저장
 1. **[FE]** 사용자가 회원정보를 수정한 후 ‘변경사항 확정하기’ 버튼을 누르면, **비동기 통신 `fetch`와 `async/await`을 이용한 REST API 'PUT' 방식**으로, 수정된 정보가 **JSON 형식으로 `body`에** 담겨 서버로 전달됩니다.
@@ -34,7 +35,7 @@
 
 ---
 
-![image](https://github.com/user-attachments/assets/51ce9e50-123d-4623-9022-7a9d23ae40f2)
+<img src="https://github.com/user-attachments/assets/51ce9e50-123d-4623-9022-7a9d23ae40f2" width="1000" style="display: block; margin: 0 auto;" />
 
 ## 📌 회원탈퇴
 1. **[FE]** 사용자가 ‘회원탈퇴’ 버튼을 클릭한 후, 모달 창에서 ‘네, 탈퇴합니다’ 버튼을 누르면, **비동기 통신 `fetch`와 `async/await`을 이용한 REST API 'DELETE' 방식**으로 세션 정보가 담긴 쿠키와 함께 요청을 보냅니다.
