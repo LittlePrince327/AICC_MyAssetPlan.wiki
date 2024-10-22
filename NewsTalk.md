@@ -16,11 +16,11 @@ Redis를 이용한 세션 관리 및 Socket.IO를 통한 실시간 메세지 통
   - Redis Pub/Sub을 통한 메시지 브로드캐스트
 
 ### API 엔드포인트
-  | app  | HTTP Method | 설명            |
-  |---------------|-------------|-----------------|
-  | /api/user      | GET        | 로그인된 유저 정보 조회   | 
-  | /api/auth/login       | POST        | 로그인 처리       |
-  | /api/auth/logout     | POST         | 로그아웃 처리    |
+  | app  | HTTP Method | 설명            |로그인 권한 필요 | 관리자 권한 필요 |
+|---------------|:-------------:|:-----------------:|:------------------:|:------------------:|
+  | /api/user      | GET        | 로그인된 유저 정보 조회   |  ✅                |                  |
+  | /api/auth/login       | POST        | 로그인 처리       | ✅                |                  |
+  | /api/auth/logout     | POST         | 로그아웃 처리    | ✅                |                  |
 
 ## 클라이언트(Client)
 **`NewsTalk.jsx`**: 익명 채팅 UI를 제공하는 React 컴포넌트입니다. 
