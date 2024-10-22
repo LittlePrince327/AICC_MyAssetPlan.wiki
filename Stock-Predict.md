@@ -129,6 +129,8 @@ ARIMA, SARIMA, Prophet, GRU, Exponential Smoothing, Seq2Seq, TFT, Support Vector
 
 📌 [Bitcoin_predict_model_traing.ipynb (비트코인 학습 파일)](https://github.com/LittlePrince327/AICC_MyAssetPlan/blob/main/server/src/algorithm/stock_predict/regression_predict/regression_bitcoin_sarima.ipynb)
 
+📌 [Samsung_predict_model_traing.ipynb (삼성전자 학습 파일)](https://github.com/LittlePrince327/AICC_MyAssetPlan/blob/main/server/src/algorithm/stock_predict/regression_predict/regression_samsung_xgboost.ipynb)
+
 📌 [DB_update.py (SARIMA 예측 함수)](https://github.com/LittlePrince327/AICC_MyAssetPlan/blob/main/map_database/DB_update.py#L907-L947)
 
 📌 [DB_update.py (XGBoost 예측 함수)](https://github.com/LittlePrince327/AICC_MyAssetPlan/blob/main/map_database/DB_update.py#L891-L905)
