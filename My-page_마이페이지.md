@@ -13,7 +13,7 @@
 - 📌 [회원탈퇴](#회원탈퇴)
 
 ---
-
+<a id="회원정보-불러오기"></a>
 <img src="https://github.com/user-attachments/assets/b805ce71-ebf1-4dfa-8223-e33dd1d23bff" width="1000" style="display: block; margin: 0 auto;" />
 
 ## 📌 회원정보 불러오기
@@ -24,7 +24,7 @@
 5. **[FE]** 전달받은 데이터를 미리 설정해둔 변수에 할당해 화면에 표시합니다.
 
 ---
-
+<a id="회원정보-수정사항-저장"></a>
 <img src="https://github.com/user-attachments/assets/2be177af-d130-4036-b061-51b645f0638d" width="1000" style="display: block; margin: 0 auto;" />
 
 ## 📌 회원정보 수정사항 저장
@@ -34,7 +34,7 @@
 4. **[FE]** 성공 메세지를 받으면 alert로 **'정보 수정 완료'를 고지**한 후 **메인 페이지로 화면을 전환**합니다.
 
 ---
-
+<a id="회원탈퇴"></a>
 <img src="https://github.com/user-attachments/assets/51ce9e50-123d-4623-9022-7a9d23ae40f2" width="1000" style="display: block; margin: 0 auto;" />
 
 ## 📌 회원탈퇴
