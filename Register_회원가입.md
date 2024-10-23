@@ -13,7 +13,7 @@
 - 📌 [회원정보 DB저장](#회원정보-db저장)
 
 ---
-
+<a id="이메일-아이디-중복확인"></a>
 <img src="https://github.com/user-attachments/assets/b4933d91-ed5f-4862-b9e6-b4c5ce1266e4" width="1000" style="display: block; margin: 0 auto;" />
 
 ## 📌 이메일 아이디 중복확인
@@ -24,7 +24,7 @@
 5. **[FE]** 메세지가 **‘가능’**이면 ‘인증코드 발송’ 버튼을 활성화하고, 사용자에게 alert로 사용 가능함을 알립니다. **‘불가능’**일 경우 사용자에게 재기입을 유도합니다.
 
 ---
-
+<a id="인증코드를-이용한-실사용-이메일-확인"></a>
 <img src="https://github.com/user-attachments/assets/f64c9160-a919-4a4d-bbf6-e8f3cee698b4" width="1000" style="display: block; margin: 0 auto;" />
 
 ## 📌 인증코드를 이용한 실사용 이메일 확인
