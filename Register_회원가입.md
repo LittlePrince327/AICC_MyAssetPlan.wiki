@@ -16,7 +16,7 @@
 
 <img src="https://github.com/user-attachments/assets/b4933d91-ed5f-4862-b9e6-b4c5ce1266e4" width="1000" style="display: block; margin: 0 auto;" />
 
-📌 ## 이메일 아이디 중복확인
+## 📌 이메일 아이디 중복확인
 1. **[FE]** 사용자가 이메일 부분의 ‘중복확인’ 버튼을 누르면, `if`문을 사용하여 기입된 길이와 내용 안에 ‘@’가 포함되어 있는지 확인합니다. **true**일 경우 2번으로 진행되며, **false**일 경우 사용자에게 **alert**로 재기입을 유도합니다.
 2. **[FE]** 비동기 통신 `fetch`와 `async/await`을 이용한 REST API **POST** 방식으로 사용자가 기입한 이메일 주소를 **JSON** 형식으로 **body**에 담아 서버에 전달합니다.
 3. **[BE]** 서버는 전달받은 이메일 주소를 변수에 저장하고, **쿼리 실행**을 통해 **Database**에서 모든 가입된 이메일을 조회합니다.
@@ -27,7 +27,7 @@
 
 <img src="https://github.com/user-attachments/assets/f64c9160-a919-4a4d-bbf6-e8f3cee698b4" width="1000" style="display: block; margin: 0 auto;" />
 
-📌 ## 인증코드를 이용한 실사용 이메일 확인
+## 📌 인증코드를 이용한 실사용 이메일 확인
 1. **[FE]** 사용자가 이메일 중복 확인 후 ‘인증코드 발송’ 버튼을 누르면, **비동기 통신 `fetch`와 `async/await`을 이용한 REST API** **POST** 방식으로 이메일 주소를 **JSON** 형식으로 **body**에 담아 서버에 전달합니다.
 2. **[BE]** 서버는 전달받은 이메일을 변수에 저장하고, **랜덤함수**를 사용해 4자리 인증코드를 생성합니다.
 3. **[BE]** 이메일 주소와 인증코드를 세션에 저장하고, 만료 기간을 10분으로 설정합니다.
@@ -42,7 +42,7 @@
 
 <img src="https://github.com/user-attachments/assets/36168519-2cc1-4a4e-b63b-cfdd5784ceb9" width="1000" style="display: block; margin: 0 auto;" />
 
-📌 ## 회원정보 DB저장
+## 📌 회원정보-DB저장
 1. **[FE]** 사용자가 회원정보를 모두 입력하고 ‘회원가입’ 버튼을 누르면, **비동기 통신 `fetch`와 `async/await`을 이용한 REST API** **POST** 방식으로 입력한 회원정보를 **JSON** 형식으로 **body**에 담아 서버에 전달합니다.
 2. **[BE]** 서버는 전달받은 이메일과 세션에 저장된 이메일을 비교하여 인증된 이메일이 맞는지 확인합니다.
 3. **[BE]** 비밀번호는 **bcrypt**를 사용해 암호화하고, 회원정보를 **Database**에 저장합니다.
