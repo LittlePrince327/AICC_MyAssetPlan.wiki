@@ -41,8 +41,8 @@
 ---
 
 <img src="https://github.com/user-attachments/assets/36168519-2cc1-4a4e-b63b-cfdd5784ceb9" width="1000" style="display: block; margin: 0 auto;" />
-
-## 📌 회원정보-DB저장
+<a id="회원정보-db저장"></a>
+## 📌 회원정보 DB저장
 1. **[FE]** 사용자가 회원정보를 모두 입력하고 ‘회원가입’ 버튼을 누르면, **비동기 통신 `fetch`와 `async/await`을 이용한 REST API** **POST** 방식으로 입력한 회원정보를 **JSON** 형식으로 **body**에 담아 서버에 전달합니다.
 2. **[BE]** 서버는 전달받은 이메일과 세션에 저장된 이메일을 비교하여 인증된 이메일이 맞는지 확인합니다.
 3. **[BE]** 비밀번호는 **bcrypt**를 사용해 암호화하고, 회원정보를 **Database**에 저장합니다.
