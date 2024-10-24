@@ -1,4 +1,20 @@
-챗봇 페이지로, 사이트 오른쪽 하단에 챗봇 아이콘이 표시됩니다.
+# 챗봇 페이지로, 사이트 오른쪽 하단에 챗봇 아이콘이 표시됩니다.
+
+| 전체 프로세스 요약 |
+|:---:|
+| **Client** <br> [Message] |
+| &darr; |
+|**Controller** <br> [Message, User id] |
+| &darr; |
+|**Python Process** <br> [Keyword, Query] |
+| &darr; |
+|**Controller** <br> [Keyword, Query Result] |
+| &darr; |
+|**Python Process** <br> [Sentence] |
+| &darr; |
+|**Controller** <br> [Sentence] |
+| &darr; |
+|**Client**|
 
 # URL 구조
 | app:accounts  | HTTP Method | 설명            | 로그인 권한 필요 | 관리자 권한 필요 |
