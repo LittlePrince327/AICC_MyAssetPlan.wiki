@@ -1,6 +1,11 @@
 # 챗봇 페이지로, 사이트 오른쪽 하단에 챗봇 아이콘이 표시됩니다.
 
-| 전체 프로세스 요약 |
+## 챗봇 모델
+📌 [Chatbot-Intent-Recognition-Modeling](https://github.com/LittlePrince327/AICC_MyAssetPlan/wiki/Chatbot-Intent-Recognition-Modeling)<br>
+📌 [Chatbot-Stock-Market-Response-Generation-Algorithm](https://github.com/LittlePrince327/AICC_MyAssetPlan/wiki/Chatbot-Stock-Market-Response-Generation-Algorithm)
+<br><br>
+## 전체 프로세스 요약
+| Chatbot Process |
 |:---:|
 | **Client** <br> [Message] |
 | &darr; |
