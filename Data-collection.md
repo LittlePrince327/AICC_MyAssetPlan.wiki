@@ -1,4 +1,5 @@
-# 전체 데이터 수집
+# 데이터 수집
+### 학습용 데이터 수집은 각 모델 설명을 참고해주세요.
 
 * **pykrx** : [Library git Link](https://github.com/sharebook-kr/pykrx, "pykrx")
 * **yfinance** : [Library git Link](https://github.com/ranaroussi/yfinance, "yfinance")
